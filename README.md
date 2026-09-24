@@ -30,7 +30,7 @@
       [ attack chain graph generator ]    
 ```
 
-> *The wyrm watches. The wyrm traces. Every path from recon to root — mapped.*
+> *The wyrm watches. The wyrm traces. Every path from recon to root/admin — mapped.*
 
 ---
 
